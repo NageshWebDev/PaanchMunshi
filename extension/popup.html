@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>PaanchMunshi</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <strong>Paanch Munshi</strong>
+      <span>You submit. The munshi only fills.</span>
+    </header>
+    <label>
+      Extension token
+      <input id="token" type="password" placeholder="jp_..." />
+    </label>
+    <button id="save" type="button">Save connection</button>
+    <button id="allow" type="button" hidden>Allow company site</button>
+    <p id="status"></p>
+    <section id="job">
+      <label>Company <input id="company" /></label>
+      <label>Role <input id="role" /></label>
+      <label>Link <input id="link" /></label>
+      <label>
+        Platform
+        <select id="platform">
+          <option value="linkedin">LinkedIn</option>
+          <option value="naukri">Naukri</option>
+          <option value="instahyre">Instahyre</option>
+          <option value="indeed">Indeed</option>
+          <option value="other">Other</option>
+        </select>
+      </label>
+    </section>
+    <div class="row">
+      <button id="capture" type="button">Read this page</button>
+      <button id="fill" type="button">Fill form</button>
+    </div>
+    <div class="row">
+      <button id="suggest" type="button">Suggest focused answer</button>
+      <button id="log" type="button" class="primary">Log application</button>
+    </div>
+    <p class="note">Log this after you click the site’s Submit button. PaanchMunshi will not click it.</p>
+    <script src="config.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

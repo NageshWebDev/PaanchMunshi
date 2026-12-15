@@ -1,0 +1,68 @@
+body {
+  width: 320px;
+  margin: 0;
+  padding: 14px;
+  font: 13px/1.4 "Segoe UI", sans-serif;
+  color: #1c1915;
+  background: #f6f3ee;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 10px;
+}
+
+header span,
+.note,
+#status {
+  color: #6b645c;
+  font-size: 12px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+input,
+select {
+  border: 1px solid #d9d1c7;
+  border-radius: 8px;
+  padding: 6px 8px;
+  background: white;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+button {
+  flex: 1;
+  border: 1px solid #d9d1c7;
+  background: white;
+  border-radius: 999px;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+
+button.primary {
+  background: #9a4e24;
+  color: white;
+  border-color: #9a4e24;
+}
+
+#save {
+  width: 100%;
+}

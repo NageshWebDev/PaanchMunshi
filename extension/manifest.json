@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "PaanchMunshi Apply",
+  "version": "0.1.0",
+  "description": "Harkara applies on Naukri from your own Chrome session. You do not press Submit.",
+  "permissions": ["activeTab", "scripting", "storage", "tabs", "alarms", "power"],
+  "host_permissions": [
+    "http://localhost:3001/*",
+    "http://127.0.0.1:3001/*",
+    "https://naukri.com/*",
+    "https://*.naukri.com/*",
+    "https://linkedin.com/*",
+    "https://*.linkedin.com/*",
+    "https://instahyre.com/*",
+    "https://*.instahyre.com/*",
+    "https://indeed.com/*",
+    "https://*.indeed.com/*",
+    "https://greenhouse.io/*",
+    "https://*.greenhouse.io/*",
+    "https://lever.co/*",
+    "https://*.lever.co/*",
+    "https://ashbyhq.com/*",
+    "https://*.ashbyhq.com/*",
+    "https://myworkday.com/*",
+    "https://*.myworkday.com/*",
+    "https://myworkdayjobs.com/*",
+    "https://*.myworkdayjobs.com/*",
+    "https://smartrecruiters.com/*",
+    "https://*.smartrecruiters.com/*"
+  ],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "action": {
+    "default_title": "PaanchMunshi",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost:3001/*", "http://127.0.0.1:3001/*"],
+      "js": ["match.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
